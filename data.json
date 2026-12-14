@@ -1,0 +1,42 @@
+{
+ "tiktok": "https://www.tiktok.com/@8xel.official",
+ "whatsapp": "https://chat.whatsapp.com/Kn7ncdONGCf5lUs5nLlFFR?s=cl&p=a&iam=2",
+ "api": "/api/tiktok",
+ "admin": [
+  "https://www.tiktok.com/@soalippy",
+  "https://www.tiktok.com/@zn.rou0",
+  "https://www.tiktok.com/@siestacoopys",
+  "https://www.tiktok.com/@fiinnpreset2"
+ ],
+ "leaderboard": [
+  { "link": "https://www.tiktok.com/@pidcuyy", "videos": 6 },
+  { "link": "https://www.tiktok.com/@zn.rou0", "videos": 4 },
+  { "link": "https://www.tiktok.com/@hurivaska", "videos": 4 },
+  { "link": "https://www.tiktok.com/@dzzyy_xml", "videos": 3 },
+  { "link": "https://www.tiktok.com/@8xel.official", "videos": 2 }
+ ],
+ "coOperated": [
+  { "name": "Zadior Preset", "link": "" },
+  { "name": "A6 (ASIX CREATOR)", "link": "" },
+  { "name": "XYLINCER", "link": "" }
+ ],
+ "partners": [
+  "Digiedaw Poeple",
+  "On My Game [ OMG ]",
+  "Super Mario Sect",
+  "Satoru Community",
+  "Two Words",
+  "Pause Play",
+  "Official 79!",
+  "007 Unity",
+  "Peacock",
+  "AX4 VIP",
+  "Heaven",
+  "A6 (ASIX CREATOR)",
+  "XYLINCER",
+    "Zadior Preset",
+    "411",
+    "Elite Group Society"
+ ],
+ "newMembers": []
+}
